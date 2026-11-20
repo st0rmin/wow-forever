@@ -1,0 +1,7 @@
+VER 3 0000000000000001 "RXPTargeting" "Ability_eyeoftheowl"
+/targetexact Forest Lurker
+/targetexact Mountain Boar
+/targetexact Elder Black Bear
+/tm !7
+/targetlasttarget [dead]
+END
