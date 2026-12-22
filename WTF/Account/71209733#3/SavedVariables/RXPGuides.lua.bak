@@ -12,6 +12,8 @@ RXPData = {
 ["realmData"] = {
 ["CAMWOW US2 Realm 8 PvP"] = {
 },
+[""] = {
+},
 },
 }
 RXPDB = {
@@ -39,8 +41,8 @@ RXPSettings = {
 "LEFT",
 nil,
 "LEFT",
-244.1666412353516,
-96.66691589355469,
+210.8333587646484,
+85.8335189819336,
 },
 },
 ["arrowFrame"] = {
@@ -66,8 +68,8 @@ nil,
 "LEFT",
 nil,
 "LEFT",
-8.333296775817871,
--129.9998016357422,
+0,
+-130.8330688476563,
 },
 },
 ["activeTargetFrame"] = {
@@ -91,7 +93,7 @@ nil,
 124.9999847412109,
 },
 ["activeItemFrame"] = {
-79.16666412353516,
+79.16667938232422,
 43,
 },
 ["activeTargetFrame"] = {
@@ -99,12 +101,13 @@ nil,
 43,
 },
 },
+["activeTheme"] = "DarkMode",
 ["goblinTele"] = false,
 ["tbcWBF"] = true,
 ["gnomeTele"] = false,
 ["portalTele"] = false,
-["macroAnnounced"] = true,
 ["enableGroupQuests"] = true,
+["macroAnnounced"] = true,
 },
 ["Thomas - PvP"] = {
 ["gnomeTele"] = false,
